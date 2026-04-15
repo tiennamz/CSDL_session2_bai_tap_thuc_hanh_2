@@ -1,0 +1,5 @@
+USE btth;
+
+ALTER TABLE persons
+ADD COLUMN phone VARCHAR(100) UNIQUE,
+DROP COLUMN city;
